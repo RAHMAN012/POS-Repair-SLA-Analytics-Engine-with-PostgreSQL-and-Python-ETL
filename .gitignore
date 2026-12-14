@@ -1,0 +1,5 @@
+.env
+logs/
+archive/
+incoming/*.csv
+__pycache__/
